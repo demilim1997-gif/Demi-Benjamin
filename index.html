@@ -3,493 +3,374 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
 <title>Demi & Benjamin Wedding</title>
-
 <style>
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    background: #fff7f8;
-    color: #805866;
-    font-family: Georgia, serif;
-    text-align: center;
-}
-
-header {
-    padding: 35px 15px;
-    background: linear-gradient(135deg,#f7dce5,#fff7f8);
-    border-bottom: 1px solid #e8bdcb;
-}
-
-.small-title {
-    font-size: 10px;
-    letter-spacing: 4px;
-}
-
-h1 {
-    font-size: 32px;
-    font-weight: normal;
-    letter-spacing: 2px;
-    margin: 15px 0;
-}
-
-.date {
-    font-size: 12px;
-    letter-spacing: 3px;
-}
-
-.container {
-    max-width: 750px;
-    margin: auto;
-    padding: 25px 12px;
-}
-
-h2 {
-    font-size: 22px;
-    font-weight: normal;
-}
-
-.description {
-    font-size: 13px;
-    color: #ad8794;
-    line-height: 1.8;
-}
-
-input {
-    width: 100%;
-    max-width: 430px;
-    padding: 16px;
-    margin: 15px auto;
-    border: 1px solid #e5bdca;
-    border-radius: 6px;
-    font-size: 16px;
-    text-align: center;
-    background: white;
-}
-
-.search-button {
-    display: block;
-    width: 100%;
-    max-width: 430px;
-    margin: 10px auto 25px;
-    padding: 16px;
-    background: #d99bad;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    letter-spacing: 2px;
-    font-size: 13px;
-}
-
-#result, #mapResult {
-    max-width: 430px;
-    margin: 20px auto;
-    padding: 20px;
-    background: white;
-    border: 1px solid #edcbd5;
-    border-radius: 8px;
-}
-
-#result:empty, #mapResult:empty {
-    display: none;
-}
-
-.table-number {
-    font-size: 36px;
-    color: #c77f96;
-    margin: 15px;
-}
-
-.map-heading {
-    margin-top: 45px;
-}
-
-.map {
-    position: relative;
-    width: 100%;
-    max-width: 700px;
-    aspect-ratio: 1280 / 900;
-    margin: 25px auto;
-    background: #fff;
-    overflow: hidden;
-    border: 1px solid #e7c5cf;
-}
-
-/* 宴会厅范围 */
-
-.room {
-    position: absolute;
-    left: 3%;
-    top: 8%;
-    width: 94%;
-    height: 78%;
-    border: 1px solid #c9aab3;
-    background: #fffdfd;
-}
-
-/* 舞台 */
-
-.stage {
-    position: absolute;
-    left: 34%;
-    top: 9%;
-    width: 32%;
-    height: 13%;
-    background: #f6dce5;
-    border: 1px solid #d9aab9;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 14px;
-    letter-spacing: 3px;
-}
-
-/* PA Desk */
-
-.pa {
-    position: absolute;
-    left: 12%;
-    top: 10%;
-    width: 17%;
-    height: 6%;
-    background: #f1d2dc;
-    border: 1px solid #d9aab9;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 10px;
-    letter-spacing: 1px;
-}
-
-/* VIP */
-
-.table {
-    position: absolute;
-    width: clamp(27px, 6%, 40px);
-    aspect-ratio: 1;
-    transform: translate(-50%,-50%);
-    border: 1px solid #d49bab;
-    border-radius: 50%;
-    background: #fff0f4;
-    color: #956575;
-    font-size: clamp(9px, 2vw, 13px);
-    font-weight: bold;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0;
-    z-index: 3;
-}
-
-.table.active {
-    background: #cf8fa4;
-    color: white;
-    border: 2px solid #a9667e;
-    transform: translate(-50%,-50%) scale(1.2);
-}
-
-.vip {
-    width: clamp(48px, 9%, 65px);
-    background: #e9bdcb;
-    color: #704858;
-    font-size: 13px;
-    border: 2px solid #bd8196;
-}
-
-/* 红地毯 L 形 */
-
-.carpet-vertical {
-    position: absolute;
-    left: 48.7%;
-    top: 60%;
-    width: 4.8%;
-    height: 40%;
-    background: #c83d45;
-    z-index: 1;
-}
-
-.carpet-horizontal {
-    position: absolute;
-    left: 51%;
-    top: 94%;
-    width: 43%;
-    height: 5%;
-    background: #c83d45;
-    z-index: 1;
-}
-
-.lift {
-    position: absolute;
-    right: 0;
-    bottom: 0;
-    width: 12%;
-    height: 13%;
-    background: #d9b2bf;
-    color: white;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 11px;
-    z-index: 2;
-    border-radius: 8px 0 0 0;
-}
-
-footer {
-    padding: 30px 10px;
-    background: #f7dce5;
-    font-size: 11px;
-    letter-spacing: 3px;
-    line-height: 2;
-}
+*{box-sizing:border-box}
+body{margin:0;background:#fff7f8;color:#805866;font-family:Georgia,serif;text-align:center}
+header{padding:35px 15px;background:linear-gradient(135deg,#f7dce5,#fff7f8);border-bottom:1px solid #e8bdcb}
+.small-title{font-size:10px;letter-spacing:4px}
+h1{font-size:32px;font-weight:normal;letter-spacing:2px;margin:15px 0}
+.date{font-size:12px;letter-spacing:3px}
+.container{max-width:750px;margin:auto;padding:25px 12px}
+h2{font-size:22px;font-weight:normal}
+.description{font-size:13px;color:#ad8794;line-height:1.8}
+input{width:100%;max-width:430px;padding:16px;margin:15px auto;border:1px solid #e5bdca;border-radius:6px;font-size:16px;text-align:center;background:white}
+.search-button{display:block;width:100%;max-width:430px;margin:10px auto 25px;padding:16px;background:#d99bad;color:white;border:none;border-radius:6px;letter-spacing:2px;font-size:13px;cursor:pointer}
+#result,#mapResult{max-width:430px;margin:20px auto;padding:20px;background:white;border:1px solid #edcbd5;border-radius:8px}
+#result:empty,#mapResult:empty{display:none}
+.table-number{font-size:36px;color:#c77f96;margin:15px}
+.map-heading{margin-top:45px}
+.map{position:relative;width:100%;max-width:700px;aspect-ratio:1280 / 900;margin:25px auto;background:#fff;overflow:hidden;border:1px solid #e7c5cf}
+.room{position:absolute;left:3%;top:8%;width:94%;height:78%;border:1px solid #c9aab3;background:#fffdfd}
+.stage{position:absolute;left:34%;top:9%;width:32%;height:13%;background:#f6dce5;border:1px solid #d9aab9;display:flex;align-items:center;justify-content:center;font-size:14px;letter-spacing:3px}
+.pa{position:absolute;left:12%;top:10%;width:17%;height:6%;background:#f1d2dc;border:1px solid #d9aab9;display:flex;align-items:center;justify-content:center;font-size:10px;letter-spacing:1px}
+.table{position:absolute;width:clamp(27px,6%,40px);aspect-ratio:1;transform:translate(-50%,-50%);border:1px solid #d49bab;border-radius:50%;background:#fff0f4;color:#956575;font-size:clamp(9px,2vw,13px);font-weight:bold;display:flex;align-items:center;justify-content:center;padding:0;z-index:3;cursor:pointer}
+.table.active{background:#cf8fa4;color:white;border:2px solid #a9667e;transform:translate(-50%,-50%) scale(1.2)}
+.vip{width:clamp(48px,9%,65px);background:#e9bdcb;color:#704858;font-size:13px;border:2px solid #bd8196}
+.carpet-vertical{position:absolute;left:48.7%;top:60%;width:4.8%;height:40%;background:#c83d45;z-index:1}
+.carpet-horizontal{position:absolute;left:51%;top:94%;width:43%;height:5%;background:#c83d45;z-index:1}
+.lift{position:absolute;right:0;bottom:0;width:12%;height:13%;background:#d9b2bf;color:white;display:flex;align-items:center;justify-content:center;font-size:11px;z-index:2;border-radius:8px 0 0 0}
+footer{padding:30px 10px;background:#f7dce5;font-size:11px;letter-spacing:3px;line-height:2}
+.match-list{list-style:none;padding:0;margin:12px 0}
+.match-list button{width:100%;padding:12px;margin:5px 0;border:1px solid #edcbd5;border-radius:6px;background:#fff7f8;color:#805866;font:14px Georgia;cursor:pointer}
+.guest-list{list-style:none;padding:0;line-height:1.9;overflow-wrap:anywhere}
+.count-note{font-size:12px;color:#ad8794}
 </style>
 </head>
-
 <body>
 
 <header>
-    <div class="small-title">THE WEDDING RECEPTION</div>
-
-    <h1>Demi & Benjamin</h1>
-
-    <div class="date">19 DECEMBER 2026</div>
+<div class="small-title">THE WEDDING RECEPTION</div>
+<h1>Demi & Benjamin</h1>
+<div class="date">19 DECEMBER 2026</div>
 </header>
 
 <div class="container">
+<h2>Find Your Table</h2>
+<p class="description">
+Welcome to our wedding celebration.<br>
+Enter your name to find your seat.
+</p>
 
-    <h2>Find Your Table</h2>
+<input id="guestName" type="text" placeholder="Enter your name" autocomplete="off" onkeydown="if(event.key==='Enter') searchGuest()">
+<button class="search-button" onclick="searchGuest()">SEARCH YOUR TABLE</button>
+<div id="result" aria-live="polite"></div>
 
-    <p class="description">
-        Welcome to our wedding celebration.<br>
-        Enter your name to find your seat.
-    </p>
+<div class="map-heading">
+<h2>Seating Plan</h2>
+<p class="description">Tap a table to view the guest list.</p>
+</div>
 
-    <input
-        id="guestName"
-        type="text"
-        placeholder="Enter your full name"
-        onkeydown="if(event.key==='Enter') searchGuest()"
-    >
+<div class="map">
+<div class="room"></div>
+<div class="stage">STAGE</div>
+<div class="pa">PA DESK</div>
+<div class="carpet-vertical"></div>
+<div class="carpet-horizontal"></div>
+<div class="lift">LIFT</div>
 
-    <button class="search-button" onclick="searchGuest()">
-        SEARCH YOUR TABLE
-    </button>
+<button class="table vip" id="table-VIP" style="left:51%;top:52.5%;" onclick="showTable('VIP')">👑 VIP</button>
+<div id="tableContainer"></div>
+</div>
 
-    <div id="result"></div>
-
-    <div class="map-heading">
-        <h2>Seating Plan</h2>
-        <p class="description">
-            Tap a table to view the guest list.
-        </p>
-    </div>
-
-    <div class="map">
-
-        <div class="room"></div>
-
-        <div class="stage">STAGE</div>
-
-        <div class="pa">PA DESK</div>
-
-        <div class="carpet-vertical"></div>
-        <div class="carpet-horizontal"></div>
-        <div class="lift">LIFT</div>
-
-        <button class="table vip"
-            id="table-VIP"
-            style="left:51%;top:52.5%;"
-            onclick="showTable('VIP')">
-            👑 VIP
-        </button>
-
-        <div id="tableContainer"></div>
-
-    </div>
-
-    <p class="description">
-        ♡ We are delighted to celebrate with you ♡
-    </p>
-
-    <div id="mapResult"></div>
-
+<p class="description">♡ We are delighted to celebrate with you ♡</p>
+<div id="mapResult"></div>
 </div>
 
 <footer>
-    WITH LOVE<br>
-    DEMI & BENJAMIN<br>
-    19.12.2026
+WITH LOVE<br>
+DEMI & BENJAMIN<br>
+19.12.2026
 </footer>
 
 <script>
-
-// 测试宾客名单
-// 之后会替换成真实名单
-
 const guests = [
-    {name:"Test Guest 1", table:"01"},
-    {name:"Test Guest 2", table:"01"},
-    {name:"Test Guest 3", table:"02"},
-    {name:"Test Guest 4", table:"02"},
-    {name:"VIP Guest 1", table:"VIP"},
-    {name:"VIP Guest 2", table:"VIP"}
+{"name":"DEMI","table":"VIP"},
+{"name":"BENJAMIN","table":"VIP"},
+{"name":"LIM CHEE HONG","table":"VIP"},
+{"name":"SIM YUK CHU","table":"VIP"},
+{"name":"LEONG CHEE WAI","table":"VIP"},
+{"name":"CHAN LAI KIN","table":"VIP"},
+{"name":"DAVID LIM","table":"VIP"},
+{"name":"LIM LEE PHIN","table":"VIP"},
+{"name":"LIEW KEN TART","table":"VIP"},
+{"name":"LEONG SOU LEN","table":"VIP"},
+{"name":"SIM KA LOONG","table":"01"},
+{"name":"SIM KA KING","table":"01"},
+{"name":"SIM KA ZHENG","table":"01"},
+{"name":"JENNY SIM","table":"01"},
+{"name":"MARY CHEW","table":"01"},
+{"name":"钟智伟","table":"02"},
+{"name":"李燕玉","table":"02"},
+{"name":"张友邦","table":"02"},
+{"name":"谢月枚","table":"02"},
+{"name":"吴玉忆传道","table":"02"},
+{"name":"叶思恩","table":"02"},
+{"name":"MAY CHUNG","table":"02"},
+{"name":"JANET LIM","table":"02"},
+{"name":"AGNES THIEN","table":"02"},
+{"name":"张顺利","table":"03"},
+{"name":"曾靖俰","table":"03"},
+{"name":"黄广文","table":"03"},
+{"name":"刘爱妮","table":"03"},
+{"name":"刘爱娜","table":"03"},
+{"name":"翁桂珠","table":"03"},
+{"name":"MARGRET TAI","table":"03"},
+{"name":"SET POH ON","table":"03"},
+{"name":"练秋娥","table":"04"},
+{"name":"华蔓萍","table":"04"},
+{"name":"叶秀娥","table":"04"},
+{"name":"叶秀华","table":"04"},
+{"name":"刘素芬","table":"04"},
+{"name":"林晓燕","table":"04"},
+{"name":"陈玉玲","table":"04"},
+{"name":"官晓慧","table":"04"},
+{"name":"李香莲","table":"04"},
+{"name":"刘思爱","table":"04"},
+{"name":"张作熙","table":"05"},
+{"name":"谢伟安","table":"05"},
+{"name":"廖明勇","table":"05"},
+{"name":"林方威","table":"05"},
+{"name":"林方俊","table":"05"},
+{"name":"张友高","table":"06"},
+{"name":"DOREEN","table":"06"},
+{"name":"SEAN","table":"06"},
+{"name":"DAVID SOON","table":"06"},
+{"name":"IRENE SOON","table":"06"},
+{"name":"PETER CHEN","table":"06"},
+{"name":"DAVID TSEN","table":"06"},
+{"name":"PRISCILLA LO","table":"07"},
+{"name":"DAPHNE VOO","table":"07"},
+{"name":"IVY CHONG","table":"07"},
+{"name":"郑宝佩 & 袁健铭","table":"07"},
+{"name":"陈贡荣阖家","table":"07"},
+{"name":"林志农阖家","table":"08"},
+{"name":"林志桀夫妇","table":"08"},
+{"name":"林志宇夫妇","table":"08"},
+{"name":"林书坤夫妇","table":"08"},
+{"name":"刘伟度夫妇","table":"09"},
+{"name":"刘翔翼阖家","table":"09"},
+{"name":"DANIEL SII & FAMILY","table":"09"},
+{"name":"陈恒良阖家","table":"10"},
+{"name":"林佑坤夫妇","table":"10"},
+{"name":"NICOLE TAN","table":"10"},
+{"name":"JANICE TSEN","table":"10"},
+{"name":"LIEW YEE KIUN","table":"10"},
+{"name":"KASEY YAPP","table":"10"},
+{"name":"DAREEN LIM","table":"10"},
+{"name":"沈月影","table":"11"},
+{"name":"周志忠","table":"11"},
+{"name":"周志明","table":"11"},
+{"name":"沈富贵","table":"11"},
+{"name":"黄学燕","table":"11"},
+{"name":"曾汉英","table":"11"},
+{"name":"杨和泰","table":"12"},
+{"name":"陈建豪","table":"12"},
+{"name":"WONG KIM YING","table":"12"},
+{"name":"JUDE VALENTINE EBOY","table":"12"},
+{"name":"PETER CHAN (玉丽）","table":"12"},
+{"name":"PETER CHAW","table":"13"},
+{"name":"张仕威","table":"13"},
+{"name":"江和彬","table":"13"},
+{"name":"张秋亮","table":"13"},
+{"name":"袁伟强","table":"13"},
+{"name":"戴道忠教师","table":"14"},
+{"name":"胡兴仪教师","table":"14"},
+{"name":"Peter侯传道","table":"14"},
+{"name":"罗凯伦长老","table":"14"},
+{"name":"司徒浩宏","table":"14"},
+{"name":"孙恩娇","table":"14"},
+{"name":"雷小萍","table":"14"},
+{"name":"黄建平会牧","table":"15"},
+{"name":"陈华祥教师","table":"15"},
+{"name":"张洁慈长老","table":"15"},
+{"name":"张顺恩长老","table":"15"},
+{"name":"黄惠和长老","table":"15"},
+{"name":"陈国胜阖家","table":"16"},
+{"name":"林振祥阖家","table":"16"},
+{"name":"林丽玮女士","table":"17"},
+{"name":"徐仕坚夫妇","table":"17"},
+{"name":"迟春国夫妇","table":"17"},
+{"name":"陈年有先生","table":"17"},
+{"name":"FRED SZTO","table":"17"},
+{"name":"LIM KIM YIN","table":"17"},
+{"name":"DERRICK LIM","table":"17"},
+{"name":"SILVER CHIN","table":"17"},
+{"name":"林方辉","table":"18"},
+{"name":"林方理","table":"18"},
+{"name":"ANNIE CHEN","table":"18"},
+{"name":"WENDY WONG","table":"18"},
+{"name":"SIEW YEN FONG","table":"18"},
+{"name":"CHIN VUN SU","table":"18"},
+{"name":"JANE CHEE","table":"18"},
+{"name":"ANNA CHONG","table":"18"},
+{"name":"JENNY PAN","table":"18"},
+{"name":"邓桂兰","table":"19"},
+{"name":"叶秀媚","table":"19"},
+{"name":"ESTHER LEE","table":"19"},
+{"name":"ALICE LO","table":"19"},
+{"name":"ANGELA TING","table":"19"},
+{"name":"ANN WONG","table":"19"},
+{"name":"DAPHNE CHIN","table":"19"},
+{"name":"DORIS SIAW","table":"19"},
+{"name":"MICHELLE WEE","table":"19"},
+{"name":"JOAN CHEE","table":"19"},
+{"name":"石敏珠","table":"20"},
+{"name":"刘春芬","table":"20"},
+{"name":"STEPHEN THIEN","table":"20"},
+{"name":"KENNY CHAN","table":"20"},
+{"name":"YAP CHUAN KUAN","table":"20"},
+{"name":"MONIQUE LEONG","table":"20"},
+{"name":"CHUNG LI LING","table":"20"},
+{"name":"IRENE WONG","table":"20"},
+{"name":"李燕珠","table":"21"},
+{"name":"黄运梅","table":"21"},
+{"name":"黄玉壳","table":"21"},
+{"name":"江子威","table":"21"},
+{"name":"何道良","table":"21"},
+{"name":"邱明方&叶丽欢","table":"21"},
+{"name":"杨善荣","table":"22"},
+{"name":"黄光亮","table":"22"},
+{"name":"陈玉慧","table":"22"},
+{"name":"ANDREW CHIN","table":"22"},
+{"name":"EDWARD WONG","table":"22"},
+{"name":"陈保新阖家","table":"23"},
+{"name":"沈荣昌夫妇","table":"23"},
+{"name":"MONY","table":"23"},
+{"name":"SANDRA HENG","table":"23"},
+{"name":"LOH MUI LAN","table":"23"},
+{"name":"JESSIE CHAU","table":"24"},
+{"name":"DIANA GOH","table":"24"},
+{"name":"LEE FUI JUN","table":"24"},
+{"name":"CHANG TZE SHEAN","table":"24"},
+{"name":"WONG SIEW QING","table":"24"},
+{"name":"VIVAN THAM","table":"24"},
+{"name":"MELISSA LIEW","table":"24"},
+{"name":"KAREN LIEW","table":"24"},
+{"name":"张玉珍老师","table":"24"},
+{"name":"新郎叔婆","table":"25"},
+{"name":"新郎姑婆&家人","table":"25"},
+{"name":"CHEW CHEE MIN","table":"25"},
+{"name":"彭建威","table":"26"},
+{"name":"LEW BOON LOONG","table":"26"},
+{"name":"JOHN CHAK","table":"26"},
+{"name":"RICHARD LIM","table":"26"},
+{"name":"VUN HUAN FOO","table":"26"},
+{"name":"KUAN YEW LIP","table":"26"}
 ];
 
-// 26桌位置
-// 按照酒店平面图，从前往后排列
-
 const positions = {
-
-    // 第一排
-    "01":[84.5,13],
-
-    // 第二排
-    "02":[9,27],
-    "03":[20,27],
-    "04":[77,27],
-    "05":[90,27],
-
-    // 第三排
-    "06":[9,41],
-    "07":[20,41],
-    "08":[31,41],
-    "09":[41,41],
-    "10":[64,41],
-    "11":[77,41],
-    "12":[91,41],
-
-    // 第四排
-    "13":[9,57],
-    "14":[20,57],
-    "15":[31,57],
-    "16":[41,57],
-    "17":[65,57],
-    "18":[78,57],
-    "19":[91,57],
-
-    // 第五排
-    "20":[9,73],
-    "21":[20,73],
-    "22":[31,73],
-    "23":[41,73],
-    "24":[65,73],
-    "25":[78,73],
-    "26":[91,73]
+"01":[84.5,13],
+"02":[9,27],
+"03":[20,27],
+"04":[77,27],
+"05":[90,27],
+"06":[9,41],
+"07":[20,41],
+"08":[31,41],
+"09":[41,41],
+"10":[64,41],
+"11":[77,41],
+"12":[91,41],
+"13":[9,57],
+"14":[20,57],
+"15":[31,57],
+"16":[41,57],
+"17":[65,57],
+"18":[78,57],
+"19":[91,57],
+"20":[9,73],
+"21":[20,73],
+"22":[31,73],
+"23":[41,73],
+"24":[65,73],
+"25":[78,73],
+"26":[91,73]
 };
 
-// 自动建立桌子
+const container=document.getElementById('tableContainer');
 
-const container = document.getElementById("tableContainer");
-
-Object.keys(positions).forEach(number => {
-
-    const button = document.createElement("button");
-
-    button.className = "table";
-    button.id = "table-" + number;
-    button.textContent = number;
-
-    button.style.left = positions[number][0] + "%";
-    button.style.top = positions[number][1] + "%";
-
-    button.onclick = function() {
-        showTable(number);
-    };
-
-    container.appendChild(button);
-
+Object.keys(positions).forEach(number=>{
+const b=document.createElement('button');
+b.className='table';
+b.id='table-'+number;
+b.textContent=number;
+b.style.left=positions[number][0]+'%';
+b.style.top=positions[number][1]+'%';
+b.onclick=()=>showTable(number);
+container.appendChild(b);
 });
 
-// 搜索宾客
-
-function searchGuest() {
-
-    const name = document.getElementById("guestName").value.trim();
-
-    const result = document.getElementById("result");
-
-    if (!name) {
-        alert("Please enter your name.");
-        return;
-    }
-
-    const guest = guests.find(
-        g => g.name.toLowerCase() === name.toLowerCase()
-    );
-
-    if (!guest) {
-        result.innerHTML = "Sorry, we couldn't find your name.";
-        return;
-    }
-
-    const table = guest.table;
-
-    result.innerHTML = `
-        <p>WELCOME!</p>
-        <p>Your table is</p>
-
-        <div class="table-number">
-            ${table === "VIP" ? "👑 VIP" : table}
-        </div>
-
-        <button class="search-button"
-            onclick="showTable('${table}')">
-            VIEW TABLE GUESTS
-        </button>
-    `;
-
-    highlightTable(table);
+function scrollToGuests(){
+document.getElementById('mapResult').scrollIntoView({behavior:'smooth',block:'start'});
 }
 
-// 查看同桌宾客
+function searchGuest(){
+const q=document.getElementById('guestName').value.trim().toLocaleLowerCase();
+const result=document.getElementById('result');
 
-function showTable(number) {
-
-    const members = guests.filter(
-        g => g.table === number
-    );
-
-    const title = number === "VIP"
-        ? "👑 VIP TABLE"
-        : "TABLE " + number;
-
-    document.getElementById("mapResult").innerHTML = `
-
-        <h2>${title}</h2>
-
-        <p class="description">
-            ${members.length} registered guests
-        </p>
-
-        <ul style="list-style:none;padding:0;line-height:2;">
-            ${
-                members.length
-                ? members.map(g => `<li>${g.name}</li>`).join("")
-                : "<li>Guest list not available yet.</li>"
-            }
-        </ul>
-    `;
-
-    highlightTable(number);
+if(!q){
+alert('Please enter your name.');
+return;
 }
 
-// 高亮桌子
+const matches=guests.filter(g=>g.name.toLocaleLowerCase().includes(q));
 
-function highlightTable(number) {
-
-    document.querySelectorAll(".table").forEach(table => {
-        table.classList.remove("active");
-    });
-
-    document.getElementById("table-" + number)
-        .classList.add("active");
-
+if(!matches.length){
+result.innerHTML='<p>Sorry, we couldn’t find your name. Please check the spelling or try another part of your name.</p>';
+return;
 }
 
+const unique=[];
+const keys=new Set();
+
+matches.forEach(g=>{
+const k=g.name+'|'+g.table;
+if(!keys.has(k)){
+keys.add(k);
+unique.push(g);
+}
+});
+
+if(unique.length===1){
+showGuest(unique[0]);
+return;
+}
+
+result.innerHTML='<h2>Please select your name</h2><p class="description">We found '+unique.length+' matching entries.</p><ul class="match-list">'+unique.map((g,i)=>'<li><button onclick="selectGuest('+i+')">'+escapeHTML(g.name)+' — '+(g.table==='VIP'?'👑 VIP':'Table '+g.table)+'</button></li>').join('')+'</ul>';
+
+window.currentMatches=unique;
+result.scrollIntoView({behavior:'smooth',block:'center'});
+}
+
+function selectGuest(i){
+showGuest(window.currentMatches[i]);
+}
+
+function showGuest(g){
+document.getElementById('result').innerHTML='<p>WELCOME!</p><p>Your table is</p><div class="table-number">'+(g.table==='VIP'?'👑 VIP':g.table)+'</div><button class="search-button" onclick="showTable(\''+g.table+'\')">VIEW TABLE GUESTS</button>';
+highlightTable(g.table);
+}
+
+function showTable(number){
+const members=guests.filter(g=>g.table===number);
+const title=number==='VIP'?'👑 VIP TABLE':'TABLE '+number;
+
+document.getElementById('mapResult').innerHTML='<h2>'+title+'</h2><p class="count-note">'+members.length+' invitation entries</p><ul class="guest-list">'+(members.length?members.map(g=>'<li>'+escapeHTML(g.name)+'</li>').join(''):'<li>Guest list not available.</li>')+'</ul>';
+
+highlightTable(number);
+scrollToGuests();
+}
+
+function highlightTable(number){
+document.querySelectorAll('.table').forEach(t=>t.classList.remove('active'));
+const el=document.getElementById('table-'+number);
+if(el)el.classList.add('active');
+}
+
+function escapeHTML(s){
+return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
 </script>
-
 </body>
 </html>
