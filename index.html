@@ -60,7 +60,6 @@ Enter your name to find your seat.
 <h2>Seating Plan</h2>
 <p class="description">Tap a table to view the guest list.</p>
 </div>
-
 <div class="map">
 <div class="room"></div>
 <div class="stage">STAGE</div>
@@ -338,7 +337,6 @@ return;
 }
 
 result.innerHTML='<h2>Please select your name</h2><p class="description">We found '+unique.length+' matching entries.</p><ul class="match-list">'+unique.map((g,i)=>'<li><button onclick="selectGuest('+i+')">'+escapeHTML(g.name)+' — '+(g.table==='VIP'?'👑 VIP':'Table '+g.table)+'</button></li>').join('')+'</ul>';
-
 window.currentMatches=unique;
 result.scrollIntoView({behavior:'smooth',block:'center'});
 }
